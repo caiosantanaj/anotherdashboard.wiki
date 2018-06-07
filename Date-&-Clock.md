@@ -1,0 +1,1 @@
+This widget show the date and hour of current local.
