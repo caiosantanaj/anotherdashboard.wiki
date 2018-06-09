@@ -35,3 +35,7 @@ E.g.:
     }
 }
 ```
+
+<p align="center">
+    <img width="50%" src="https://i.imgur.com/HDBxXZP.png" title="Pie Chart" />
+</p>
