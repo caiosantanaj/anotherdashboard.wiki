@@ -33,3 +33,7 @@ E.g.:
     }
 }
 ```
+
+<p align="center">
+    <img width="50%" src="https://i.imgur.com/DZx2htL.png" title="Line Chart" />
+</p>
