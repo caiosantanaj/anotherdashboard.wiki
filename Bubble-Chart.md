@@ -40,3 +40,7 @@ E.g.:
     }
 }
 ```
+
+<p align="center">
+    <img width="50%" src="https://i.imgur.com/6Y1r8AR.png" title="Bubble Chart" />
+</p>
