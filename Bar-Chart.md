@@ -35,3 +35,7 @@ E.g.:
     }
 }
 ```
+
+<p align="center">
+    <img width="50%" src="https://i.imgur.com/gX7XZ7G.png" title="Bar Chart" />
+</p>
