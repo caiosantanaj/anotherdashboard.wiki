@@ -32,3 +32,7 @@ E.g.:
     }
 }
 ```
+
+<p align="center">
+    <img width="50%" src="https://i.imgur.com/Cb0XZ8E.png" title="Value Chart" />
+</p>
