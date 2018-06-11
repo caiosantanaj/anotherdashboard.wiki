@@ -14,7 +14,7 @@ On Bubble Chart the form must be filled as follows:
 {
     "name": "Name of chart",
     "data": {
-        "label": "nome",
+        "label": "name",
         "values": {
             "x": 3,
             "y": 3,
@@ -32,6 +32,7 @@ E.g.:
 {
     "name": "",
     "data": {
+        "label": "nome",
         "x": 3,
         "y": 3,
         "r": 2
