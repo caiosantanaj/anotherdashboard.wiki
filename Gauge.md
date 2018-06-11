@@ -15,7 +15,6 @@ On Gauge the form must be filled as follows:
 ```json
 {
     "name": "Name of chart",
-    "type": "gauge",
     "max": 30,
     "min": 0,
     "data": {
@@ -30,7 +29,6 @@ E.g.:
 ```json
 {
     "name": "",
-    "type": "gauge",
     "max": "",
     "min": "",
     "data": {
