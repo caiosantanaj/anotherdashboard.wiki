@@ -13,7 +13,6 @@ On Value Evolution the form must be filled as follows:
 ```json
 {
     "name": "Name of chart",
-    "type": "value",
     "data": {
       "value": 3
     }
@@ -26,7 +25,6 @@ E.g.:
 ```json
 {
     "name": "",
-    "type": "value",
     "data": {
       "value": 3
     }
