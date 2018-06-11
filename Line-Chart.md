@@ -14,7 +14,6 @@ On LineChart the form must be filled as follows:
 ```json
 {
     "name": "Name of chart",
-    "type": "line",
     "data": {
       "value": 3
     }
