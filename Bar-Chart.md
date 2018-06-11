@@ -13,7 +13,6 @@ On BarChart the form must be filled as follows:
 ```json
 {
     "name": "Name of chart",
-    "type": "bar",
     "data": {
         "label": "name",
         "value": 2
