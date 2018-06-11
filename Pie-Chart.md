@@ -13,7 +13,6 @@ On PieChart the form must be filled as follows:
 ```json
 {
     "name": "Name of chart",
-    "type": "pie",
     "data": {
         "label": "name",
         "value": 2
@@ -28,7 +27,6 @@ E.g.:
 ```json
 {
     "name": "",
-    "type": "bar",
     "data": {
         "label": "name",
         "value": 2
