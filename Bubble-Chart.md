@@ -13,7 +13,6 @@ On Bubble Chart the form must be filled as follows:
 ```json
 {
     "name": "Name of chart",
-    "type": "buble",
     "data": {
         "label": "nome",
         "values": {
@@ -32,7 +31,6 @@ E.g.:
 ```json
 {
     "name": "",
-    "type": "buble",
     "data": {
         "x": 3,
         "y": 3,
