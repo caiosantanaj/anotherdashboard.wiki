@@ -27,7 +27,6 @@ E.g.:
 ```json
 {
     "name": "",
-    "type": "line",
     "data": {
       "value": 3
     }
