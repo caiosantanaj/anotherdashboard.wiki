@@ -12,7 +12,7 @@ On Value Evolution the form must be filled as follows:
 ### Json
 ```json
 {
-    "name": "Name of chart",
+    "name": "Value Evolution Simulator",
     "data": {
       "value": 3
     }
