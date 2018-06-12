@@ -12,7 +12,7 @@ On Bubble Chart the form must be filled as follows:
 ### Json
 ```json
 {
-    "name": "Name of chart",
+    "name": "Bubble Simulator",
     "data": {
         "label": "name",
         "values": {
