@@ -14,7 +14,7 @@ On Gauge the form must be filled as follows:
 ### Json
 ```json
 {
-    "name": "Name of chart",
+    "name": "Gauge Simulator",
     "max": 30,
     "min": 0,
     "data": {
