@@ -13,7 +13,7 @@ On LineChart the form must be filled as follows:
 ### Json
 ```json
 {
-    "name": "Name of chart",
+    "name": "Line Simulator",
     "data": {
       "value": 3
     }
