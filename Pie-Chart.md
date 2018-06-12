@@ -12,7 +12,7 @@ On PieChart the form must be filled as follows:
 ### Json
 ```json
 {
-    "name": "Name of chart",
+    "name": "Pie Simulator",
     "data": {
         "label": "name",
         "value": 2
